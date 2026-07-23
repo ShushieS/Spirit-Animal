@@ -1,0 +1,15 @@
+{
+  "key.categories.spiritanimal": "Spirit Animal Mod",
+  "key.spiritanimal.toggle_freecam": "Toggle Freecam",
+  "key.spiritanimal.toggle_player_control": "Toggle Player Control (stay in Freecam)",
+  "key.spiritanimal.double_speed": "Double Speed",
+  "key.spiritanimal.open_config": "Open Config Menu",
+  "spiritanimal.configuration.tracerEnabled": "Tracer",
+  "spiritanimal.configuration.smoothMode": "Movement Smoothing",
+  "spiritanimal.configuration.defaultSpeed": "Default Speed",
+  "spiritanimal.configuration.scrollStepTenths": "Alt+Scroll Speed Step (x0.1)",
+  "spiritanimal.configuration.doubleSpeedToggle": "Double Speed is a Toggle",
+  "spiritanimal.smoothmode.off": "Off",
+  "spiritanimal.smoothmode.ramped": "Ramped",
+  "spiritanimal.smoothmode.vanilla": "Vanilla-style"
+}
