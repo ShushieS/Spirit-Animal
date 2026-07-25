@@ -11,5 +11,6 @@
   "spiritanimal.configuration.doubleSpeedToggle": "Double Speed is a Toggle",
   "spiritanimal.smoothmode.off": "Off",
   "spiritanimal.smoothmode.ramped": "Ramped",
-  "spiritanimal.smoothmode.vanilla": "Vanilla-style"
+  "spiritanimal.smoothmode.vanilla": "Vanilla-style",
+  "spiritanimal.actionbar.speed": "Speed: %s"
 }

@@ -1,5 +1,7 @@
 package com.riley.freecam.client.feature;
 
+import java.util.Locale;
+
 import com.mojang.authlib.GameProfile;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
@@ -15,6 +17,7 @@ import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.player.LocalPlayer;
 import net.minecraft.client.player.RemotePlayer;
 import net.minecraft.client.renderer.MultiBufferSource;
+import net.minecraft.network.chat.Component;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.level.Level;
@@ -177,6 +180,11 @@ public final class FreecamFeature {
         }
 
         sessionSpeed = Mth.clamp(sessionSpeed + scrollDelta * SpiritAnimalConfig.scrollStep(), MIN_SPEED, MAX_SPEED);
+
+        String formattedSpeed = String.format(Locale.ROOT, "%.1f", sessionSpeed);
+        Minecraft.getInstance().gui.setOverlayMessage(
+            Component.translatable("spiritanimal.actionbar.speed", formattedSpeed), false);
+
         return true;
     }
 
