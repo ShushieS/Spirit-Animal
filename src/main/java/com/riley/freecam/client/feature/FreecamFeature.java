@@ -20,7 +20,6 @@ import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.network.chat.Component;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.Entity;
-import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.Vec3;
 
@@ -155,13 +154,11 @@ public final class FreecamFeature {
             previousCameraEntity = newPlayer;
         }
 
-        Level newLevel = newPlayer.level();
-        if (cameraEntity.level() != newLevel) {
-            setEnabled(false);
-            return;
-        }
+        setEnabled(false);
+    }
 
-        Minecraft.getInstance().setCameraEntity(cameraEntity);
+    public void disable() {
+        setEnabled(false);
     }
 
     public void onClientLevelReset() {

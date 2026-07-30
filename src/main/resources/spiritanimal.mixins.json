@@ -9,6 +9,7 @@
     "FreecamLocalPlayerMixin",
     "FreecamHandMixin",
     "FreecamCameraOffsetMixin",
-    "FreecamHudMixin"
+    "FreecamHudMixin",
+    "FreecamDeathMixin"
   ]
 }
