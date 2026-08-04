@@ -28,7 +28,7 @@ public class SpiritAnimalClient {
     public static final KeyMapping TOGGLE_FREECAM_KEY = new KeyMapping(
             "key.spiritanimal.toggle_freecam",
             InputConstants.Type.KEYSYM,
-            GLFW.GLFW_KEY_RIGHT_SHIFT,
+            GLFW.GLFW_KEY_UNKNOWN,
             "key.categories.spiritanimal");
 
     public static final KeyMapping TOGGLE_PLAYER_CONTROL_KEY = new KeyMapping(
@@ -46,7 +46,7 @@ public class SpiritAnimalClient {
     public static final KeyMapping OPEN_CONFIG_KEY = new KeyMapping(
             "key.spiritanimal.open_config",
             InputConstants.Type.KEYSYM,
-            GLFW.GLFW_KEY_UNKNOWN,
+            GLFW.GLFW_KEY_RIGHT_SHIFT,
             "key.categories.spiritanimal");
 
     private static ModContainer modContainer;
