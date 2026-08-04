@@ -13,11 +13,11 @@
 
 ## Config
 
-- **Tracer** find where your real body is
-- **Movement Smoothing** options for people who like different thing
-- **Default Speed** for how zoomy your spirit animal starts off at
-- **Alt+Scroll Speed Step** how fast adjust zoomies adjusts zoomies
-- **Double Speed is a Toggle** so you don't have to hold down double speed bind
+- **Tracer** - find where your real body is
+- **Movement Smoothing** - options for people who like different thing
+- **Default Speed** - for how zoomy your spirit animal starts off at
+- **Alt+Scroll Speed Step** - how fast adjust zoomies adjusts zoomies
+- **Double Speed is a Toggle** - so you don't have to hold down double speed bind
 
 ## Fun facts
 - Renders real body properly
