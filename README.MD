@@ -5,7 +5,7 @@
 | Action | Default Key |
 |---|---|
 | Toggle Spirit Animal | unbound |
-| Toggle Player Control (stay in Freecam) | unbound |
+| Toggle Player Control (stay in Spirit Mode) | unbound |
 | Double Speed | Left Ctrl |
 | Open Config Menu | Right Shift |
 

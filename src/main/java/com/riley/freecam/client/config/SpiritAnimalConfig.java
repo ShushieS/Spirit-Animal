@@ -11,7 +11,7 @@ public final class SpiritAnimalConfig {
 
     public static final ModConfigSpec.BooleanValue TRACER_ENABLED = BUILDER
         .comment("Draw a tracer line and box around your real body while Freecam is active.")
-        .define("tracerEnabled", true);
+        .define("tracerEnabled", false);
 
     public static final ModConfigSpec.EnumValue<SmoothMode> SMOOTH_MODE = BUILDER
         .comment("How Freecam movement eases in/out. Off = instant start/stop, no coasting. "
